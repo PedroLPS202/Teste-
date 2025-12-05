@@ -1,0 +1,226 @@
+/* Variáveis para facilitar manutenção e consistência */
+:root {
+  --primary-color: #cc0000;
+  --primary-hover: #a80000;
+  --secondary-bg: #f9f9f9;
+  --text-color: #222;
+  --footer-bg: #111;
+  --shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  --border-radius: 5px;
+  --transition: 0.3s ease;
+}
+
+/* Reset e base */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--secondary-bg);
+  color: var(--text-color);
+  line-height: 1.6; /* Melhora legibilidade */
+}
+
+/* Header */
+header {
+  background: var(--primary-color);
+  color: white;
+  padding: 20px; /* Aumentado para melhor espaçamento */
+  text-align: center;
+  box-shadow: var(--shadow); /* Adiciona profundidade */
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 3rem); /* Responsivo com clamp */
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: var(--transition);
+}
+
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+  outline: 2px solid white; /* Foco acessível */
+}
+
+/* Main */
+main {
+  padding: 20px;
+  max-width: 1200px; /* Limita largura para telas grandes */
+  margin: 0 auto; /* Centraliza */
+}
+
+/* Seções específicas */
+#elenco h2,
+#contato h2 {
+  border-bottom: 3px solid var(--primary-color);
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+  font-size: clamp(1.2rem, 3vw, 2rem); /* Responsivo */
+}
+
+#elenco ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid; /* Grid para layout flexível */
+  gap: 10px;
+}
+
+#elenco li {
+  background: white;
+  padding: 12px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+#elenco li:hover {
+  background: #ffe6e6;
+  transform: scale(1.01);
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Aumentado para melhor espaçamento */
+  max-width: 500px; /* Limita largura */
+}
+
+form input,
+form textarea {
+  padding: 12px; /* Aumentado */
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: border-color var(--transition);
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+form button {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: bold;
+}
+
+form button:hover,
+form button:focus {
+  background: var(--primary-hover);
+  outline: 2px solid var(--primary-color); /* Foco acessível */
+}
+
+/* Footer */
+footer {
+  background: var(--footer-bg);
+  color: white;
+  text-align: center;
+  padding: 15px; /* Aumentado */
+  margin-top: 20px;
+}
+
+footer a {
+  color: #ccc;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+footer a:hover,
+footer a:focus {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Tipografia geral */
+h1 {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(1.2rem, 3vw, 2rem);
+}
+
+p {
+  font-size: clamp(1rem, 1.8vw, 1.5rem);
+}
+
+/* Mídia */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--border-radius); /* Suaviza bordas */
+}
+
+/* Tabelas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+td,
+th {
+  padding: 10px; /* Aumentado */
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: var(--secondary-bg);
+  font-weight: bold;
+}
+
+/* Media Queries para responsividade */
+@media (max-width: 768px) {
+  header {
+    padding: 15px;
+  }
+  
+  nav a {
+    display: block; /* Empilha links em mobile */
+    margin: 10px 0;
+  }
+  
+  main {
+    padding: 15px;
+  }
+  
+  #elenco ul {
+    grid-template-columns: 1fr; /* Uma coluna em mobile */
+  }
+  
+  form {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  p {
+    font-size: 1.1rem;
+  }
+}

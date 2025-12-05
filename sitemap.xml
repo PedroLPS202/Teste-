@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset 
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://seusite.com/index.html</loc>
+  </url>
+  <url>
+    <loc>https://seusite.com/contato.html</loc>
+  </url>
+  <url>
+    <loc>https://seusite.com/elenco.html</loc>
+  </url>
+  <url>
+    <loc>https://seusite.com/fotos.html</loc>
+  </url>
+
+</urlset>
